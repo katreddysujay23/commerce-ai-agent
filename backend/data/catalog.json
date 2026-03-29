@@ -1,0 +1,2022 @@
+[
+  {
+    "id": "sports_tshirts_001",
+    "title": "AeroFit AeroDry Training Tee",
+    "brand": "AeroFit",
+    "category": "sports_tshirts",
+    "price": 24.99,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "breathable",
+      "lightweight",
+      "moisture_wicking"
+    ],
+    "use_case_tags": [
+      "gym",
+      "training",
+      "sports"
+    ],
+    "color": "black",
+    "rating": 4.3,
+    "review_count": 124,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/sports_tshirts_001.jpg"
+  },
+  {
+    "id": "sports_tshirts_002",
+    "title": "PulseWear MotionFlex Performance Tee",
+    "brand": "PulseWear",
+    "category": "sports_tshirts",
+    "price": 26.99,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "breathable",
+      "quick_dry",
+      "stretch_fabric"
+    ],
+    "use_case_tags": [
+      "running",
+      "training",
+      "sports"
+    ],
+    "color": "blue",
+    "rating": 4.4,
+    "review_count": 138,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/sports_tshirts_002.jpg"
+  },
+  {
+    "id": "sports_tshirts_003",
+    "title": "StrideCore SprintCool Active Tee",
+    "brand": "StrideCore",
+    "category": "sports_tshirts",
+    "price": 22.99,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "lightweight",
+      "soft_fabric",
+      "performance_fit"
+    ],
+    "use_case_tags": [
+      "gym",
+      "workout",
+      "daily_training"
+    ],
+    "color": "gray",
+    "rating": 4.2,
+    "review_count": 97,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/sports_tshirts_003.jpg"
+  },
+  {
+    "id": "sports_tshirts_004",
+    "title": "PeakMotion CoreMove Sports Tee",
+    "brand": "PeakMotion",
+    "category": "sports_tshirts",
+    "price": 27.99,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "moisture_wicking",
+      "athletic_fit",
+      "durable"
+    ],
+    "use_case_tags": [
+      "sports",
+      "training",
+      "fitness"
+    ],
+    "color": "white",
+    "rating": 4.5,
+    "review_count": 182,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/sports_tshirts_004.jpg"
+  },
+  {
+    "id": "sports_tshirts_005",
+    "title": "FlexZone BreathFit Training Tee",
+    "brand": "FlexZone",
+    "category": "sports_tshirts",
+    "price": 29.99,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "breathable",
+      "odor_resistant",
+      "lightweight"
+    ],
+    "use_case_tags": [
+      "gym",
+      "cardio",
+      "workout"
+    ],
+    "color": "navy",
+    "rating": 4.1,
+    "review_count": 88,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/sports_tshirts_005.jpg"
+  },
+  {
+    "id": "sports_tshirts_006",
+    "title": "CoreAthletica Velocity Mesh Tee",
+    "brand": "CoreAthletica",
+    "category": "sports_tshirts",
+    "price": 25.99,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "quick_dry",
+      "mesh_panels",
+      "stretch_fabric"
+    ],
+    "use_case_tags": [
+      "running",
+      "sports",
+      "fitness"
+    ],
+    "color": "red",
+    "rating": 4.4,
+    "review_count": 143,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/sports_tshirts_006.jpg"
+  },
+  {
+    "id": "sports_tshirts_007",
+    "title": "SprintLab PowerLift Workout Tee",
+    "brand": "SprintLab",
+    "category": "sports_tshirts",
+    "price": 23.99,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "soft_fabric",
+      "gym_ready",
+      "athletic_fit"
+    ],
+    "use_case_tags": [
+      "strength_training",
+      "gym",
+      "workout"
+    ],
+    "color": "green",
+    "rating": 4.3,
+    "review_count": 119,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/sports_tshirts_007.jpg"
+  },
+  {
+    "id": "sports_tshirts_008",
+    "title": "MoveLite EndureRun Performance Tee",
+    "brand": "MoveLite",
+    "category": "sports_tshirts",
+    "price": 28.99,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "performance_fit",
+      "sweat_control",
+      "lightweight"
+    ],
+    "use_case_tags": [
+      "running",
+      "outdoor_training",
+      "fitness"
+    ],
+    "color": "charcoal",
+    "rating": 4.6,
+    "review_count": 201,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/sports_tshirts_008.jpg"
+  },
+  {
+    "id": "sports_tshirts_009",
+    "title": "TrainEdge StrideDry Sports Tee",
+    "brand": "TrainEdge",
+    "category": "sports_tshirts",
+    "price": 24.49,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "breathable",
+      "durable",
+      "training_ready"
+    ],
+    "use_case_tags": [
+      "training",
+      "sports",
+      "gym"
+    ],
+    "color": "orange",
+    "rating": 4.2,
+    "review_count": 105,
+    "inventory_status": "out_of_stock",
+    "image_path": "product_images/sports_tshirts_009.jpg"
+  },
+  {
+    "id": "sports_tshirts_010",
+    "title": "ActiveForm GymCore Active Tee",
+    "brand": "ActiveForm",
+    "category": "sports_tshirts",
+    "price": 26.49,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "quick_dry",
+      "soft_fabric",
+      "stretch_fabric"
+    ],
+    "use_case_tags": [
+      "fitness",
+      "daily_training",
+      "sports"
+    ],
+    "color": "maroon",
+    "rating": 4.5,
+    "review_count": 156,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/sports_tshirts_010.jpg"
+  },
+  {
+    "id": "sports_tshirts_011",
+    "title": "RapidFit FlexMotion Training Tee",
+    "brand": "RapidFit",
+    "category": "sports_tshirts",
+    "price": 27.49,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "athletic_fit",
+      "moisture_wicking",
+      "durable"
+    ],
+    "use_case_tags": [
+      "gym",
+      "cardio",
+      "training"
+    ],
+    "color": "teal",
+    "rating": 4.4,
+    "review_count": 149,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/sports_tshirts_011.jpg"
+  },
+  {
+    "id": "sports_tshirts_012",
+    "title": "GymFlow PeakAir Performance Tee",
+    "brand": "GymFlow",
+    "category": "sports_tshirts",
+    "price": 29.49,
+    "currency": "USD",
+    "description": "A performance sports t-shirt designed for active training, breathable comfort, and lightweight movement during workouts.",
+    "attributes": [
+      "breathable",
+      "lightweight",
+      "performance_fit"
+    ],
+    "use_case_tags": [
+      "sports",
+      "workout",
+      "training"
+    ],
+    "color": "olive",
+    "rating": 4.6,
+    "review_count": 210,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/sports_tshirts_012.jpg"
+  },
+  {
+    "id": "casual_tshirts_001",
+    "title": "UrbanTrail Everyday Comfort Tee",
+    "brand": "UrbanTrail",
+    "category": "casual_tshirts",
+    "price": 19.99,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "soft_fabric",
+      "relaxed_fit",
+      "everyday_comfort"
+    ],
+    "use_case_tags": [
+      "casual",
+      "daily_wear",
+      "weekend"
+    ],
+    "color": "white",
+    "rating": 4.2,
+    "review_count": 89,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/casual_tshirts_001.jpg"
+  },
+  {
+    "id": "casual_tshirts_002",
+    "title": "DailyThread CityEase Casual Tee",
+    "brand": "DailyThread",
+    "category": "casual_tshirts",
+    "price": 18.99,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "cotton_blend",
+      "lightweight",
+      "casual_style"
+    ],
+    "use_case_tags": [
+      "casual",
+      "city_wear",
+      "daily_use"
+    ],
+    "color": "black",
+    "rating": 4.1,
+    "review_count": 76,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/casual_tshirts_002.jpg"
+  },
+  {
+    "id": "casual_tshirts_003",
+    "title": "NorthLane Weekend Cotton Tee",
+    "brand": "NorthLane",
+    "category": "casual_tshirts",
+    "price": 20.99,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "soft_fabric",
+      "daily_wear",
+      "classic_fit"
+    ],
+    "use_case_tags": [
+      "weekend",
+      "casual",
+      "relaxed"
+    ],
+    "color": "gray",
+    "rating": 4.3,
+    "review_count": 112,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/casual_tshirts_003.jpg"
+  },
+  {
+    "id": "casual_tshirts_004",
+    "title": "PlainForm SoftBlend Daily Tee",
+    "brand": "PlainForm",
+    "category": "casual_tshirts",
+    "price": 21.49,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "breathable",
+      "casual_style",
+      "comfortable"
+    ],
+    "use_case_tags": [
+      "daily_wear",
+      "casual",
+      "office_casual"
+    ],
+    "color": "navy",
+    "rating": 4.4,
+    "review_count": 134,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/casual_tshirts_004.jpg"
+  },
+  {
+    "id": "casual_tshirts_005",
+    "title": "EasyWear RelaxFit Crew Tee",
+    "brand": "EasyWear",
+    "category": "casual_tshirts",
+    "price": 17.99,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "relaxed_fit",
+      "soft_fabric",
+      "minimal_design"
+    ],
+    "use_case_tags": [
+      "lounging",
+      "casual",
+      "weekend"
+    ],
+    "color": "beige",
+    "rating": 4.0,
+    "review_count": 65,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/casual_tshirts_005.jpg"
+  },
+  {
+    "id": "casual_tshirts_006",
+    "title": "StreetRoot Urban Basic Tee",
+    "brand": "StreetRoot",
+    "category": "casual_tshirts",
+    "price": 22.99,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "everyday_comfort",
+      "durable",
+      "lightweight"
+    ],
+    "use_case_tags": [
+      "casual",
+      "streetwear",
+      "daily_use"
+    ],
+    "color": "olive",
+    "rating": 4.5,
+    "review_count": 148,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/casual_tshirts_006.jpg"
+  },
+  {
+    "id": "casual_tshirts_007",
+    "title": "ComfortNest StreetEase Cotton Tee",
+    "brand": "ComfortNest",
+    "category": "casual_tshirts",
+    "price": 19.49,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "cotton_blend",
+      "soft_fabric",
+      "street_style"
+    ],
+    "use_case_tags": [
+      "streetwear",
+      "casual",
+      "weekend"
+    ],
+    "color": "brown",
+    "rating": 4.2,
+    "review_count": 91,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/casual_tshirts_007.jpg"
+  },
+  {
+    "id": "casual_tshirts_008",
+    "title": "MetroCotton CloudSoft Casual Tee",
+    "brand": "MetroCotton",
+    "category": "casual_tshirts",
+    "price": 23.49,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "comfortable",
+      "daily_wear",
+      "relaxed_fit"
+    ],
+    "use_case_tags": [
+      "casual",
+      "daily_wear",
+      "travel"
+    ],
+    "color": "blue",
+    "rating": 4.6,
+    "review_count": 177,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/casual_tshirts_008.jpg"
+  },
+  {
+    "id": "casual_tshirts_009",
+    "title": "SoftLine DailyWear Essential Tee",
+    "brand": "SoftLine",
+    "category": "casual_tshirts",
+    "price": 18.49,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "classic_fit",
+      "soft_fabric",
+      "easy_care"
+    ],
+    "use_case_tags": [
+      "daily_use",
+      "casual",
+      "comfort"
+    ],
+    "color": "charcoal",
+    "rating": 4.1,
+    "review_count": 82,
+    "inventory_status": "out_of_stock",
+    "image_path": "product_images/casual_tshirts_009.jpg"
+  },
+  {
+    "id": "casual_tshirts_010",
+    "title": "EverydayCo EasyMotion Basic Tee",
+    "brand": "EverydayCo",
+    "category": "casual_tshirts",
+    "price": 20.49,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "lightweight",
+      "casual_style",
+      "comfortable"
+    ],
+    "use_case_tags": [
+      "casual",
+      "relaxed",
+      "weekend"
+    ],
+    "color": "cream",
+    "rating": 4.3,
+    "review_count": 109,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/casual_tshirts_010.jpg"
+  },
+  {
+    "id": "casual_tshirts_011",
+    "title": "Relaxd Classic Comfort Tee",
+    "brand": "Relaxd",
+    "category": "casual_tshirts",
+    "price": 21.99,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "minimal_design",
+      "soft_fabric",
+      "daily_wear"
+    ],
+    "use_case_tags": [
+      "minimal",
+      "casual",
+      "daily_wear"
+    ],
+    "color": "green",
+    "rating": 4.4,
+    "review_count": 121,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/casual_tshirts_011.jpg"
+  },
+  {
+    "id": "casual_tshirts_012",
+    "title": "Weekender Weekend Relax Tee",
+    "brand": "Weekender",
+    "category": "casual_tshirts",
+    "price": 22.49,
+    "currency": "USD",
+    "description": "A casual everyday t-shirt made for comfort, soft feel, and relaxed wear across daily routines and weekends.",
+    "attributes": [
+      "relaxed_fit",
+      "weekend_style",
+      "soft_fabric"
+    ],
+    "use_case_tags": [
+      "weekend",
+      "casual",
+      "lounging"
+    ],
+    "color": "maroon",
+    "rating": 4.5,
+    "review_count": 139,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/casual_tshirts_012.jpg"
+  },
+  {
+    "id": "running_shoes_001",
+    "title": "StrideX RoadFlex 5",
+    "brand": "StrideX",
+    "category": "running_shoes",
+    "price": 89.99,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "cushioned",
+      "breathable",
+      "grip_sole",
+      "lightweight"
+    ],
+    "use_case_tags": [
+      "running",
+      "road_running",
+      "gym"
+    ],
+    "color": "blue",
+    "rating": 4.5,
+    "review_count": 203,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/running_shoes_001.jpg"
+  },
+  {
+    "id": "running_shoes_002",
+    "title": "RunNova PaceRunner Pro",
+    "brand": "RunNova",
+    "category": "running_shoes",
+    "price": 94.99,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "lightweight",
+      "shock_absorption",
+      "road_ready"
+    ],
+    "use_case_tags": [
+      "running",
+      "training",
+      "daily_use"
+    ],
+    "color": "black",
+    "rating": 4.4,
+    "review_count": 187,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/running_shoes_002.jpg"
+  },
+  {
+    "id": "running_shoes_003",
+    "title": "PeakPace AirStride Daily",
+    "brand": "PeakPace",
+    "category": "running_shoes",
+    "price": 99.99,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "breathable",
+      "cushioned",
+      "durable_outsole"
+    ],
+    "use_case_tags": [
+      "road_running",
+      "fitness",
+      "cardio"
+    ],
+    "color": "white",
+    "rating": 4.6,
+    "review_count": 244,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/running_shoes_003.jpg"
+  },
+  {
+    "id": "running_shoes_004",
+    "title": "VelocityLab Velocity Glide",
+    "brand": "VelocityLab",
+    "category": "running_shoes",
+    "price": 84.99,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "flexible",
+      "lightweight",
+      "training_ready"
+    ],
+    "use_case_tags": [
+      "gym",
+      "running",
+      "workout"
+    ],
+    "color": "gray",
+    "rating": 4.3,
+    "review_count": 166,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/running_shoes_004.jpg"
+  },
+  {
+    "id": "running_shoes_005",
+    "title": "RoadForm Endure Road 3",
+    "brand": "RoadForm",
+    "category": "running_shoes",
+    "price": 109.99,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "high_cushion",
+      "grip_sole",
+      "breathable"
+    ],
+    "use_case_tags": [
+      "long_runs",
+      "running",
+      "fitness"
+    ],
+    "color": "red",
+    "rating": 4.7,
+    "review_count": 291,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/running_shoes_005.jpg"
+  },
+  {
+    "id": "running_shoes_006",
+    "title": "AeroStep AeroSprint Fit",
+    "brand": "AeroStep",
+    "category": "running_shoes",
+    "price": 92.49,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "responsive_midsole",
+      "lightweight",
+      "breathable"
+    ],
+    "use_case_tags": [
+      "running",
+      "speed_training",
+      "cardio"
+    ],
+    "color": "green",
+    "rating": 4.4,
+    "review_count": 178,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/running_shoes_006.jpg"
+  },
+  {
+    "id": "running_shoes_007",
+    "title": "MotionRush Motion Cushion Run",
+    "brand": "MotionRush",
+    "category": "running_shoes",
+    "price": 96.99,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "shock_absorption",
+      "durable_outsole",
+      "comfortable_fit"
+    ],
+    "use_case_tags": [
+      "training",
+      "gym",
+      "running"
+    ],
+    "color": "orange",
+    "rating": 4.5,
+    "review_count": 214,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/running_shoes_007.jpg"
+  },
+  {
+    "id": "running_shoes_008",
+    "title": "PaceCraft PaceFlow Trainer",
+    "brand": "PaceCraft",
+    "category": "running_shoes",
+    "price": 88.49,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "grip_sole",
+      "flexible",
+      "daily_trainer"
+    ],
+    "use_case_tags": [
+      "daily_training",
+      "running",
+      "fitness"
+    ],
+    "color": "navy",
+    "rating": 4.2,
+    "review_count": 152,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/running_shoes_008.jpg"
+  },
+  {
+    "id": "running_shoes_009",
+    "title": "SprintEdge TrackEdge Lite",
+    "brand": "SprintEdge",
+    "category": "running_shoes",
+    "price": 102.99,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "breathable",
+      "race_inspired",
+      "lightweight"
+    ],
+    "use_case_tags": [
+      "running",
+      "tempo_runs",
+      "workout"
+    ],
+    "color": "silver",
+    "rating": 4.6,
+    "review_count": 238,
+    "inventory_status": "out_of_stock",
+    "image_path": "product_images/running_shoes_009.jpg"
+  },
+  {
+    "id": "running_shoes_010",
+    "title": "TrackFlow RoadLift Active",
+    "brand": "TrackFlow",
+    "category": "running_shoes",
+    "price": 90.99,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "cushioned",
+      "stable_support",
+      "durable_outsole"
+    ],
+    "use_case_tags": [
+      "gym",
+      "cardio",
+      "daily_use"
+    ],
+    "color": "yellow",
+    "rating": 4.3,
+    "review_count": 171,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/running_shoes_010.jpg"
+  },
+  {
+    "id": "running_shoes_011",
+    "title": "CoreRun CoreStride Run",
+    "brand": "CoreRun",
+    "category": "running_shoes",
+    "price": 97.49,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "responsive_midsole",
+      "breathable",
+      "road_ready"
+    ],
+    "use_case_tags": [
+      "road_running",
+      "fitness",
+      "training"
+    ],
+    "color": "teal",
+    "rating": 4.5,
+    "review_count": 209,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/running_shoes_011.jpg"
+  },
+  {
+    "id": "running_shoes_012",
+    "title": "MoveTrail TrailMove Hybrid",
+    "brand": "MoveTrail",
+    "category": "running_shoes",
+    "price": 104.99,
+    "currency": "USD",
+    "description": "A running shoe built for cushioning, breathable support, and reliable traction across daily runs, workouts, and active routines.",
+    "attributes": [
+      "hybrid_traction",
+      "cushioned",
+      "durable_outsole"
+    ],
+    "use_case_tags": [
+      "running",
+      "outdoor_training",
+      "hybrid_use"
+    ],
+    "color": "charcoal",
+    "rating": 4.6,
+    "review_count": 263,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/running_shoes_012.jpg"
+  },
+  {
+    "id": "backpacks_001",
+    "title": "PeakForm Commute Pack",
+    "brand": "PeakForm",
+    "category": "backpacks",
+    "price": 54.99,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "laptop_compartment",
+      "ergonomic_straps",
+      "durable"
+    ],
+    "use_case_tags": [
+      "commute",
+      "college",
+      "office"
+    ],
+    "color": "gray",
+    "rating": 4.4,
+    "review_count": 156,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/backpacks_001.jpg"
+  },
+  {
+    "id": "backpacks_002",
+    "title": "UrbanCarry Urban Laptop Pack",
+    "brand": "UrbanCarry",
+    "category": "backpacks",
+    "price": 59.99,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "water_resistant",
+      "laptop_compartment",
+      "organized_storage"
+    ],
+    "use_case_tags": [
+      "office",
+      "commute",
+      "travel"
+    ],
+    "color": "black",
+    "rating": 4.5,
+    "review_count": 171,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/backpacks_002.jpg"
+  },
+  {
+    "id": "backpacks_003",
+    "title": "TrailGrid Trail Utility Bag",
+    "brand": "TrailGrid",
+    "category": "backpacks",
+    "price": 49.99,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "durable",
+      "multiple_pockets",
+      "comfortable_straps"
+    ],
+    "use_case_tags": [
+      "travel",
+      "daily_use",
+      "outdoor"
+    ],
+    "color": "navy",
+    "rating": 4.2,
+    "review_count": 118,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/backpacks_003.jpg"
+  },
+  {
+    "id": "backpacks_004",
+    "title": "PackNest Daily Carry Backpack",
+    "brand": "PackNest",
+    "category": "backpacks",
+    "price": 64.99,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "lightweight",
+      "organized_storage",
+      "daily_use"
+    ],
+    "use_case_tags": [
+      "college",
+      "daily_use",
+      "commute"
+    ],
+    "color": "olive",
+    "rating": 4.6,
+    "review_count": 204,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/backpacks_004.jpg"
+  },
+  {
+    "id": "backpacks_005",
+    "title": "MoveHaul Flex Storage Pack",
+    "brand": "MoveHaul",
+    "category": "backpacks",
+    "price": 57.49,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "ergonomic_straps",
+      "durable",
+      "compact_design"
+    ],
+    "use_case_tags": [
+      "office",
+      "commute",
+      "daily_use"
+    ],
+    "color": "brown",
+    "rating": 4.3,
+    "review_count": 137,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/backpacks_005.jpg"
+  },
+  {
+    "id": "backpacks_006",
+    "title": "NorthPack Campus Move Bag",
+    "brand": "NorthPack",
+    "category": "backpacks",
+    "price": 52.99,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "laptop_compartment",
+      "campus_ready",
+      "lightweight"
+    ],
+    "use_case_tags": [
+      "college",
+      "campus",
+      "daily_use"
+    ],
+    "color": "blue",
+    "rating": 4.3,
+    "review_count": 126,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/backpacks_006.jpg"
+  },
+  {
+    "id": "backpacks_007",
+    "title": "MetroLoad Metro Travel Pack",
+    "brand": "MetroLoad",
+    "category": "backpacks",
+    "price": 68.99,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "travel_ready",
+      "water_resistant",
+      "durable"
+    ],
+    "use_case_tags": [
+      "travel",
+      "office",
+      "commute"
+    ],
+    "color": "charcoal",
+    "rating": 4.7,
+    "review_count": 229,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/backpacks_007.jpg"
+  },
+  {
+    "id": "backpacks_008",
+    "title": "CoreTravel Compact Utility Pack",
+    "brand": "CoreTravel",
+    "category": "backpacks",
+    "price": 46.99,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "compact_design",
+      "multiple_pockets",
+      "easy_carry"
+    ],
+    "use_case_tags": [
+      "daily_use",
+      "city_travel",
+      "commute"
+    ],
+    "color": "green",
+    "rating": 4.1,
+    "review_count": 97,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/backpacks_008.jpg"
+  },
+  {
+    "id": "backpacks_009",
+    "title": "DailyGear Transit Laptop Backpack",
+    "brand": "DailyGear",
+    "category": "backpacks",
+    "price": 61.99,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "office_ready",
+      "laptop_compartment",
+      "organized_storage"
+    ],
+    "use_case_tags": [
+      "office",
+      "laptop_carry",
+      "daily_use"
+    ],
+    "color": "beige",
+    "rating": 4.5,
+    "review_count": 183,
+    "inventory_status": "out_of_stock",
+    "image_path": "product_images/backpacks_009.jpg"
+  },
+  {
+    "id": "backpacks_010",
+    "title": "LoadCraft Everyday Gear Pack",
+    "brand": "LoadCraft",
+    "category": "backpacks",
+    "price": 55.49,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "daily_use",
+      "durable",
+      "comfortable_straps"
+    ],
+    "use_case_tags": [
+      "daily_use",
+      "commute",
+      "travel"
+    ],
+    "color": "red",
+    "rating": 4.4,
+    "review_count": 149,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/backpacks_010.jpg"
+  },
+  {
+    "id": "backpacks_011",
+    "title": "TransitEdge Office Commute Pack",
+    "brand": "TransitEdge",
+    "category": "backpacks",
+    "price": 63.49,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "professional_style",
+      "ergonomic_straps",
+      "water_resistant"
+    ],
+    "use_case_tags": [
+      "office",
+      "professional",
+      "commute"
+    ],
+    "color": "silver",
+    "rating": 4.6,
+    "review_count": 211,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/backpacks_011.jpg"
+  },
+  {
+    "id": "backpacks_012",
+    "title": "CarryWorks AllDay Carry Pack",
+    "brand": "CarryWorks",
+    "category": "backpacks",
+    "price": 58.99,
+    "currency": "USD",
+    "description": "A practical backpack designed for commuting, daily storage, and comfortable carry with durable construction and organized compartments.",
+    "attributes": [
+      "all_day_comfort",
+      "organized_storage",
+      "durable"
+    ],
+    "use_case_tags": [
+      "college",
+      "office",
+      "daily_use"
+    ],
+    "color": "white",
+    "rating": 4.5,
+    "review_count": 175,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/backpacks_012.jpg"
+  },
+  {
+    "id": "headphones_001",
+    "title": "PulseSound QuietCore",
+    "brand": "PulseSound",
+    "category": "headphones",
+    "price": 129.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "noise_cancelling",
+      "wireless",
+      "long_battery",
+      "comfortable_fit"
+    ],
+    "use_case_tags": [
+      "work",
+      "travel",
+      "music"
+    ],
+    "color": "black",
+    "rating": 4.6,
+    "review_count": 312,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/headphones_001.jpg"
+  },
+  {
+    "id": "headphones_002",
+    "title": "QuietBeat AirBeat Wireless",
+    "brand": "QuietBeat",
+    "category": "headphones",
+    "price": 119.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "wireless",
+      "lightweight",
+      "clear_audio"
+    ],
+    "use_case_tags": [
+      "music",
+      "daily_use",
+      "commute"
+    ],
+    "color": "white",
+    "rating": 4.4,
+    "review_count": 248,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/headphones_002.jpg"
+  },
+  {
+    "id": "headphones_003",
+    "title": "AudioCore BassDrive Pro",
+    "brand": "AudioCore",
+    "category": "headphones",
+    "price": 139.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "deep_bass",
+      "wireless",
+      "long_battery"
+    ],
+    "use_case_tags": [
+      "music",
+      "workout",
+      "travel"
+    ],
+    "color": "blue",
+    "rating": 4.5,
+    "review_count": 286,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/headphones_003.jpg"
+  },
+  {
+    "id": "headphones_004",
+    "title": "SoundNest ClearTune ANC",
+    "brand": "SoundNest",
+    "category": "headphones",
+    "price": 149.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "noise_cancelling",
+      "premium_sound",
+      "comfortable_fit"
+    ],
+    "use_case_tags": [
+      "work",
+      "focus",
+      "travel"
+    ],
+    "color": "gray",
+    "rating": 4.7,
+    "review_count": 331,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/headphones_004.jpg"
+  },
+  {
+    "id": "headphones_005",
+    "title": "WaveForm StudioFlow",
+    "brand": "WaveForm",
+    "category": "headphones",
+    "price": 109.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "studio_sound",
+      "wired_wireless",
+      "comfortable_fit"
+    ],
+    "use_case_tags": [
+      "music",
+      "editing",
+      "work"
+    ],
+    "color": "silver",
+    "rating": 4.3,
+    "review_count": 201,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/headphones_005.jpg"
+  },
+  {
+    "id": "headphones_006",
+    "title": "TunePeak TravelSound Max",
+    "brand": "TunePeak",
+    "category": "headphones",
+    "price": 159.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "travel_ready",
+      "noise_cancelling",
+      "long_battery"
+    ],
+    "use_case_tags": [
+      "travel",
+      "work",
+      "music"
+    ],
+    "color": "navy",
+    "rating": 4.8,
+    "review_count": 359,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/headphones_006.jpg"
+  },
+  {
+    "id": "headphones_007",
+    "title": "BassLine PulseAudio Lite",
+    "brand": "BassLine",
+    "category": "headphones",
+    "price": 99.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "lightweight",
+      "wireless",
+      "daily_use"
+    ],
+    "use_case_tags": [
+      "commute",
+      "daily_use",
+      "music"
+    ],
+    "color": "red",
+    "rating": 4.2,
+    "review_count": 174,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/headphones_007.jpg"
+  },
+  {
+    "id": "headphones_008",
+    "title": "EchoSpace ComfortBeat 2",
+    "brand": "EchoSpace",
+    "category": "headphones",
+    "price": 124.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "comfortable_fit",
+      "clear_audio",
+      "wireless"
+    ],
+    "use_case_tags": [
+      "work",
+      "calls",
+      "music"
+    ],
+    "color": "green",
+    "rating": 4.5,
+    "review_count": 267,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/headphones_008.jpg"
+  },
+  {
+    "id": "headphones_009",
+    "title": "ClearTone NoiseBlock Fit",
+    "brand": "ClearTone",
+    "category": "headphones",
+    "price": 134.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "noise_cancelling",
+      "work_ready",
+      "comfortable_fit"
+    ],
+    "use_case_tags": [
+      "office",
+      "focus",
+      "travel"
+    ],
+    "color": "charcoal",
+    "rating": 4.6,
+    "review_count": 295,
+    "inventory_status": "out_of_stock",
+    "image_path": "product_images/headphones_009.jpg"
+  },
+  {
+    "id": "headphones_010",
+    "title": "BeatSphere SoundWave Focus",
+    "brand": "BeatSphere",
+    "category": "headphones",
+    "price": 144.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "premium_sound",
+      "wireless",
+      "long_battery"
+    ],
+    "use_case_tags": [
+      "music",
+      "work",
+      "daily_use"
+    ],
+    "color": "beige",
+    "rating": 4.7,
+    "review_count": 322,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/headphones_010.jpg"
+  },
+  {
+    "id": "headphones_011",
+    "title": "SonicFlow EchoQuiet Plus",
+    "brand": "SonicFlow",
+    "category": "headphones",
+    "price": 154.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "clear_audio",
+      "noise_cancelling",
+      "travel_ready"
+    ],
+    "use_case_tags": [
+      "travel",
+      "focus",
+      "music"
+    ],
+    "color": "purple",
+    "rating": 4.8,
+    "review_count": 348,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/headphones_011.jpg"
+  },
+  {
+    "id": "headphones_012",
+    "title": "NoiseCraft TuneSphere ANC",
+    "brand": "NoiseCraft",
+    "category": "headphones",
+    "price": 164.99,
+    "currency": "USD",
+    "description": "A headphone model built for wireless listening, comfortable wear, and strong audio performance across work, music, and travel.",
+    "attributes": [
+      "premium_sound",
+      "long_battery",
+      "comfortable_fit"
+    ],
+    "use_case_tags": [
+      "work",
+      "music",
+      "premium_use"
+    ],
+    "color": "brown",
+    "rating": 4.9,
+    "review_count": 387,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/headphones_012.jpg"
+  },
+  {
+    "id": "smart_watches_001",
+    "title": "MotionLab FitTrack S",
+    "brand": "MotionLab",
+    "category": "smart_watches",
+    "price": 149.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "heart_rate_tracking",
+      "sleep_tracking",
+      "gps",
+      "water_resistant"
+    ],
+    "use_case_tags": [
+      "fitness",
+      "running",
+      "daily_use"
+    ],
+    "color": "black",
+    "rating": 4.3,
+    "review_count": 141,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/smart_watches_001.jpg"
+  },
+  {
+    "id": "smart_watches_002",
+    "title": "FitCore PulseMonitor X",
+    "brand": "FitCore",
+    "category": "smart_watches",
+    "price": 159.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "gps",
+      "fitness_tracking",
+      "long_battery"
+    ],
+    "use_case_tags": [
+      "fitness",
+      "gym",
+      "tracking"
+    ],
+    "color": "blue",
+    "rating": 4.4,
+    "review_count": 155,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/smart_watches_002.jpg"
+  },
+  {
+    "id": "smart_watches_003",
+    "title": "PulseTrack ActiveSync Pro",
+    "brand": "PulseTrack",
+    "category": "smart_watches",
+    "price": 169.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "heart_rate_tracking",
+      "step_tracking",
+      "sleep_tracking"
+    ],
+    "use_case_tags": [
+      "health",
+      "daily_use",
+      "fitness"
+    ],
+    "color": "gray",
+    "rating": 4.5,
+    "review_count": 173,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/smart_watches_003.jpg"
+  },
+  {
+    "id": "smart_watches_004",
+    "title": "ActiveGrid MotionBand 4",
+    "brand": "ActiveGrid",
+    "category": "smart_watches",
+    "price": 139.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "water_resistant",
+      "daily_notifications",
+      "lightweight"
+    ],
+    "use_case_tags": [
+      "daily_use",
+      "notifications",
+      "fitness"
+    ],
+    "color": "silver",
+    "rating": 4.2,
+    "review_count": 119,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/smart_watches_004.jpg"
+  },
+  {
+    "id": "smart_watches_005",
+    "title": "WristSync RunTrack Lite",
+    "brand": "WristSync",
+    "category": "smart_watches",
+    "price": 179.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "gps",
+      "run_tracking",
+      "comfortable_band"
+    ],
+    "use_case_tags": [
+      "running",
+      "gps_tracking",
+      "fitness"
+    ],
+    "color": "white",
+    "rating": 4.6,
+    "review_count": 196,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/smart_watches_005.jpg"
+  },
+  {
+    "id": "smart_watches_006",
+    "title": "MoveSense WellnessWatch 2",
+    "brand": "MoveSense",
+    "category": "smart_watches",
+    "price": 154.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "wellness_tracking",
+      "sleep_tracking",
+      "daily_use"
+    ],
+    "use_case_tags": [
+      "health",
+      "sleep",
+      "daily_use"
+    ],
+    "color": "navy",
+    "rating": 4.3,
+    "review_count": 148,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/smart_watches_006.jpg"
+  },
+  {
+    "id": "smart_watches_007",
+    "title": "TrackSphere CoreVitals X",
+    "brand": "TrackSphere",
+    "category": "smart_watches",
+    "price": 189.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "advanced_metrics",
+      "gps",
+      "heart_rate_tracking"
+    ],
+    "use_case_tags": [
+      "advanced_fitness",
+      "running",
+      "health"
+    ],
+    "color": "green",
+    "rating": 4.7,
+    "review_count": 214,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/smart_watches_007.jpg"
+  },
+  {
+    "id": "smart_watches_008",
+    "title": "CorePulse DailyPulse Fit",
+    "brand": "CorePulse",
+    "category": "smart_watches",
+    "price": 144.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "fitness_tracking",
+      "lightweight",
+      "daily_notifications"
+    ],
+    "use_case_tags": [
+      "gym",
+      "daily_use",
+      "fitness"
+    ],
+    "color": "red",
+    "rating": 4.2,
+    "review_count": 128,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/smart_watches_008.jpg"
+  },
+  {
+    "id": "smart_watches_009",
+    "title": "SmartStride GPS Active Watch",
+    "brand": "SmartStride",
+    "category": "smart_watches",
+    "price": 174.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "run_tracking",
+      "gps",
+      "water_resistant"
+    ],
+    "use_case_tags": [
+      "running",
+      "outdoor_training",
+      "fitness"
+    ],
+    "color": "charcoal",
+    "rating": 4.5,
+    "review_count": 181,
+    "inventory_status": "out_of_stock",
+    "image_path": "product_images/smart_watches_009.jpg"
+  },
+  {
+    "id": "smart_watches_010",
+    "title": "LifeBeat HealthTrack Air",
+    "brand": "LifeBeat",
+    "category": "smart_watches",
+    "price": 164.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "health_tracking",
+      "sleep_tracking",
+      "comfortable_band"
+    ],
+    "use_case_tags": [
+      "health",
+      "wellness",
+      "daily_use"
+    ],
+    "color": "beige",
+    "rating": 4.4,
+    "review_count": 162,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/smart_watches_010.jpg"
+  },
+  {
+    "id": "smart_watches_011",
+    "title": "TempoWatch TempoFit Smart",
+    "brand": "TempoWatch",
+    "category": "smart_watches",
+    "price": 184.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "fitness_tracking",
+      "heart_rate_tracking",
+      "long_battery"
+    ],
+    "use_case_tags": [
+      "fitness",
+      "tracking",
+      "training"
+    ],
+    "color": "purple",
+    "rating": 4.6,
+    "review_count": 205,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/smart_watches_011.jpg"
+  },
+  {
+    "id": "smart_watches_012",
+    "title": "VitalSync VitalBand Pro",
+    "brand": "VitalSync",
+    "category": "smart_watches",
+    "price": 194.99,
+    "currency": "USD",
+    "description": "A smart watch designed for fitness tracking, health monitoring, and daily wearable convenience with reliable sensors and battery life.",
+    "attributes": [
+      "advanced_metrics",
+      "wellness_tracking",
+      "premium_build"
+    ],
+    "use_case_tags": [
+      "premium_use",
+      "health",
+      "fitness"
+    ],
+    "color": "gold",
+    "rating": 4.7,
+    "review_count": 223,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/smart_watches_012.jpg"
+  },
+  {
+    "id": "water_bottles_001",
+    "title": "CoreHydrate SteelFlow",
+    "brand": "CoreHydrate",
+    "category": "water_bottles",
+    "price": 21.99,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "insulated",
+      "stainless_steel",
+      "leakproof",
+      "easy_carry"
+    ],
+    "use_case_tags": [
+      "gym",
+      "office",
+      "travel"
+    ],
+    "color": "silver",
+    "rating": 4.5,
+    "review_count": 98,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/water_bottles_001.jpg"
+  },
+  {
+    "id": "water_bottles_002",
+    "title": "HydroPeak HydroMax Flask",
+    "brand": "HydroPeak",
+    "category": "water_bottles",
+    "price": 24.99,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "double_wall",
+      "leakproof",
+      "travel_ready"
+    ],
+    "use_case_tags": [
+      "travel",
+      "daily_use",
+      "office"
+    ],
+    "color": "black",
+    "rating": 4.4,
+    "review_count": 114,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/water_bottles_002.jpg"
+  },
+  {
+    "id": "water_bottles_003",
+    "title": "FlowSteel DailySip Bottle",
+    "brand": "FlowSteel",
+    "category": "water_bottles",
+    "price": 19.99,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "lightweight",
+      "easy_carry",
+      "daily_use"
+    ],
+    "use_case_tags": [
+      "daily_use",
+      "school",
+      "office"
+    ],
+    "color": "blue",
+    "rating": 4.3,
+    "review_count": 87,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/water_bottles_003.jpg"
+  },
+  {
+    "id": "water_bottles_004",
+    "title": "PureCarry TrailCarry Steel",
+    "brand": "PureCarry",
+    "category": "water_bottles",
+    "price": 26.99,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "stainless_steel",
+      "insulated",
+      "durable"
+    ],
+    "use_case_tags": [
+      "travel",
+      "gym",
+      "outdoor"
+    ],
+    "color": "white",
+    "rating": 4.6,
+    "review_count": 136,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/water_bottles_004.jpg"
+  },
+  {
+    "id": "water_bottles_005",
+    "title": "AquaTrail ChillCore Bottle",
+    "brand": "AquaTrail",
+    "category": "water_bottles",
+    "price": 22.49,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "cold_retention",
+      "leakproof",
+      "gym_ready"
+    ],
+    "use_case_tags": [
+      "gym",
+      "fitness",
+      "daily_use"
+    ],
+    "color": "green",
+    "rating": 4.4,
+    "review_count": 101,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/water_bottles_005.jpg"
+  },
+  {
+    "id": "water_bottles_006",
+    "title": "ThermaSip ThermaGrip Flask",
+    "brand": "ThermaSip",
+    "category": "water_bottles",
+    "price": 27.49,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "double_wall",
+      "easy_grip",
+      "travel_ready"
+    ],
+    "use_case_tags": [
+      "travel",
+      "office",
+      "commute"
+    ],
+    "color": "red",
+    "rating": 4.7,
+    "review_count": 149,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/water_bottles_006.jpg"
+  },
+  {
+    "id": "water_bottles_007",
+    "title": "DailyHydro ActiveHydrate Bottle",
+    "brand": "DailyHydro",
+    "category": "water_bottles",
+    "price": 20.99,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "lightweight",
+      "gym_ready",
+      "easy_carry"
+    ],
+    "use_case_tags": [
+      "gym",
+      "daily_use",
+      "fitness"
+    ],
+    "color": "gray",
+    "rating": 4.2,
+    "review_count": 79,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/water_bottles_007.jpg"
+  },
+  {
+    "id": "water_bottles_008",
+    "title": "CoolCore PureSteel Carry",
+    "brand": "CoolCore",
+    "category": "water_bottles",
+    "price": 25.99,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "stainless_steel",
+      "durable",
+      "daily_use"
+    ],
+    "use_case_tags": [
+      "office",
+      "daily_use",
+      "travel"
+    ],
+    "color": "navy",
+    "rating": 4.5,
+    "review_count": 121,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/water_bottles_008.jpg"
+  },
+  {
+    "id": "water_bottles_009",
+    "title": "SteelStream ColdLock Bottle",
+    "brand": "SteelStream",
+    "category": "water_bottles",
+    "price": 23.99,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "cold_retention",
+      "leakproof",
+      "easy_carry"
+    ],
+    "use_case_tags": [
+      "fitness",
+      "travel",
+      "daily_use"
+    ],
+    "color": "teal",
+    "rating": 4.4,
+    "review_count": 108,
+    "inventory_status": "out_of_stock",
+    "image_path": "product_images/water_bottles_009.jpg"
+  },
+  {
+    "id": "water_bottles_010",
+    "title": "CarrySip GymSip Flask",
+    "brand": "CarrySip",
+    "category": "water_bottles",
+    "price": 18.99,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "gym_ready",
+      "compact_design",
+      "lightweight"
+    ],
+    "use_case_tags": [
+      "gym",
+      "commute",
+      "daily_use"
+    ],
+    "color": "orange",
+    "rating": 4.1,
+    "review_count": 72,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/water_bottles_010.jpg"
+  },
+  {
+    "id": "water_bottles_011",
+    "title": "HydraMove TravelHydro Steel",
+    "brand": "HydraMove",
+    "category": "water_bottles",
+    "price": 28.49,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "travel_ready",
+      "insulated",
+      "stainless_steel"
+    ],
+    "use_case_tags": [
+      "travel",
+      "outdoor",
+      "office"
+    ],
+    "color": "purple",
+    "rating": 4.6,
+    "review_count": 157,
+    "inventory_status": "low_stock",
+    "image_path": "product_images/water_bottles_011.jpg"
+  },
+  {
+    "id": "water_bottles_012",
+    "title": "DrinkFlow EverydayFlow Bottle",
+    "brand": "DrinkFlow",
+    "category": "water_bottles",
+    "price": 22.99,
+    "currency": "USD",
+    "description": "A reusable water bottle designed for everyday hydration with durable build, easy carry, and practical temperature retention.",
+    "attributes": [
+      "daily_use",
+      "easy_carry",
+      "durable"
+    ],
+    "use_case_tags": [
+      "daily_use",
+      "office",
+      "home"
+    ],
+    "color": "charcoal",
+    "rating": 4.3,
+    "review_count": 93,
+    "inventory_status": "in_stock",
+    "image_path": "product_images/water_bottles_012.jpg"
+  }
+]
